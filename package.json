@@ -1,0 +1,15 @@
+{
+  "name": "my-workout-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-build weekly workout planner, routine designer, and guided interval timer.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node scripts/dev-server.mjs",
+    "sync:repdb": "node scripts/sync-repdb.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
